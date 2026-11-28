@@ -31,9 +31,9 @@ interface Skill {
 // Skills Database
 const SKILLS: Skill[] = [
   // Programming Languages
-  { name: "Python", category: "Programming Languages", level: "Advanced", color: "#3776ab", icon: SiPython, projects: ["AlphaGuard AI", "Alarm & Reminder API System"] },
+  { name: "Python", category: "Programming Languages", level: "Advanced", color: "#3776ab", icon: SiPython, projects: ["Lyvern - AI PR Review Bot", "AlphaGuard AI", "Alarm & Reminder API System"] },
   { name: "JavaScript", category: "Programming Languages", level: "Expert", color: "#f7df1e", icon: SiJavascript, projects: ["ClubSphere", "AlphaGuard AI", "QR Complaint & Feedback System", "Nexaris", "ResumeIQ Analyzer", "NeoNexus Internship"] },
-  { name: "TypeScript", category: "Programming Languages", level: "Advanced", color: "#3178c6", icon: SiTypescript, projects: ["Nexaris", "NeoNexus Internship"] },
+  { name: "TypeScript", category: "Programming Languages", level: "Advanced", color: "#3178c6", icon: SiTypescript, projects: ["Lyvern - AI PR Review Bot", "Nexaris", "NeoNexus Internship"] },
   { name: "SQL", category: "Programming Languages", level: "Advanced", color: "#0078d4", icon: FaDatabase, projects: ["ClubSphere", "AlphaGuard AI", "QR Complaint & Feedback System", "ResumeIQ Analyzer"] },
   { name: "C", category: "Programming Languages", level: "Intermediate", color: "#a8b9cc", icon: SiC, projects: ["Data Structures & Algorithms (Academic)"] },
 
@@ -55,7 +55,7 @@ const SKILLS: Skill[] = [
   { name: "Software Development", category: "Backend", level: "Expert", color: "#a855f7", icon: FaCodeBranch, projects: ["ClubSphere", "AlphaGuard AI", "QR Complaint & Feedback System", "ResumeIQ Analyzer", "Open Source Contributions"] },
 
   // Databases
-  { name: "PostgreSQL", category: "Databases", level: "Advanced", color: "#336791", icon: SiPostgresql, projects: ["ClubSphere", "AlphaGuard AI", "ResumeIQ Analyzer"] },
+  { name: "PostgreSQL", category: "Databases", level: "Advanced", color: "#336791", icon: SiPostgresql, projects: ["Lyvern - AI PR Review Bot", "ClubSphere", "AlphaGuard AI", "ResumeIQ Analyzer"] },
   { name: "MySQL", category: "Databases", level: "Advanced", color: "#4479a1", icon: SiMysql, projects: ["QR Complaint & Feedback System"] },
   { name: "MongoDB", category: "Databases", level: "Advanced", color: "#47a248", icon: SiMongodb, projects: ["ClubSphere"] },
   { name: "Database Design", category: "Databases", level: "Advanced", color: "#f59e0b", icon: FaDatabase, projects: ["ClubSphere", "AlphaGuard AI", "QR Complaint & Feedback System", "ResumeIQ Analyzer"] },
@@ -70,20 +70,20 @@ const SKILLS: Skill[] = [
   { name: "Prompt Engineering", category: "AI & Machine Learning", level: "Advanced", color: "#14b8a6", icon: TbPrompt, projects: ["AlphaGuard AI", "ResumeIQ Analyzer"] },
   { name: "Deep Learning Fundamentals", category: "AI & Machine Learning", level: "Intermediate", color: "#8b5cf6", icon: TbBrain, projects: [] },
   { name: "Computer Vision Fundamentals", category: "AI & Machine Learning", level: "Intermediate", color: "#3b82f6", icon: TbBrain, projects: [] },
-  { name: "Gemini API", category: "AI & Machine Learning", level: "Advanced", color: "#1a73e8", icon: SiGoogle, projects: ["AlphaGuard AI", "ResumeIQ Analyzer"] },
+  { name: "Gemini API", category: "AI & Machine Learning", level: "Advanced", color: "#1a73e8", icon: SiGoogle, projects: ["Lyvern - AI PR Review Bot", "AlphaGuard AI", "ResumeIQ Analyzer"] },
   { name: "AI Systems", category: "AI & Machine Learning", level: "Advanced", color: "#8b5cf6", icon: FaBrain, projects: ["AlphaGuard AI", "ResumeIQ Analyzer"] },
   { name: "ATS Analysis", category: "AI & Machine Learning", level: "Advanced", color: "#10b981", icon: VscChecklist, projects: ["ResumeIQ Analyzer"] },
 
   // Cloud & DevOps
-  { name: "Docker", category: "Cloud & DevOps", level: "Intermediate", color: "#2496ed", icon: SiDocker, projects: ["Open Source Contributions"] },
+  { name: "Docker", category: "Cloud & DevOps", level: "Intermediate", color: "#2496ed", icon: SiDocker, projects: ["Lyvern - AI PR Review Bot", "Open Source Contributions"] },
   { name: "AWS", category: "Cloud & DevOps", level: "Intermediate", color: "#ff9900", icon: FaAws, projects: [] },
   { name: "Linux", category: "Cloud & DevOps", level: "Advanced", color: "#fcc624", icon: SiLinux, projects: ["Open Source Contributions", "System Administration"] },
   { name: "Git", category: "Cloud & DevOps", level: "Expert", color: "#f05032", icon: SiGit, projects: ["All Projects", "Open Source Contributions"] },
   { name: "GitHub", category: "Cloud & DevOps", level: "Expert", color: "#ffffff", icon: SiGithub, projects: ["All Projects", "Open Source Contributions"] },
-  { name: "GitHub Actions", category: "Cloud & DevOps", level: "Advanced", color: "#2088ff", icon: SiGithubactions, projects: ["Open Source Contributions", "CI/CD Setup"] },
+  { name: "GitHub Actions", category: "Cloud & DevOps", level: "Advanced", color: "#2088ff", icon: SiGithubactions, projects: ["Lyvern - AI PR Review Bot", "Open Source Contributions", "CI/CD Setup"] },
   { name: "CI/CD Pipelines", category: "Cloud & DevOps", level: "Advanced", color: "#10b981", icon: TbSettingsAutomation, projects: ["Open Source Contributions"] },
   { name: "Render", category: "Cloud & DevOps", level: "Advanced", color: "#46e3b7", icon: GoPlay, projects: ["Alarm & Reminder API System"] },
-  { name: "Vercel", category: "Cloud & DevOps", level: "Expert", color: "#ffffff", icon: SiVercel, projects: ["ClubSphere", "AlphaGuard AI", "Nexaris", "ResumeIQ Analyzer"] },
+  { name: "Vercel", category: "Cloud & DevOps", level: "Expert", color: "#ffffff", icon: SiVercel, projects: ["Lyvern - AI PR Review Bot", "ClubSphere", "AlphaGuard AI", "Nexaris", "ResumeIQ Analyzer"] },
 
   // Testing
   { name: "Jest", category: "Testing", level: "Intermediate", color: "#c21325", icon: SiJest, projects: ["Open Source UI Testing", "NeoNexus Internship"] },

@@ -13,6 +13,7 @@ interface Project {
   image: string;
   link?: string;
   buttonLabel?: string;
+  extraLinks?: { label: string; url: string }[];
 }
 
 const projects: Project[] = [
@@ -24,6 +25,19 @@ const projects: Project[] = [
     image: "/images/09_kmra_card.jpg",
     link: "https://bhuvan-somisetty.github.io/kmra/",
     buttonLabel: "Live Demo",
+  },
+  {
+    name: "Lyvern - AI PR Review Bot",
+    category: "GitHub App for Pull Request Reviews",
+    about:
+      "Reviews pull requests end to end: inline comments on the exact lines, request-changes or policy-gated approval, merge-conflict notices and dismissal of its own stale reviews. Analyzers for Python, JS/TS and Go, plus a model trained on 6,400 real PRs (AUC 0.75).",
+    image: "/images/13_lyvern_card.jpg",
+    link: "https://lyvern.vercel.app/dashboard",
+    buttonLabel: "Live Dashboard",
+    extraLinks: [
+      { label: "Demo PR", url: "https://github.com/bhuvan-somisetty/lyvern-sandbox/pull/5" },
+      { label: "GitHub", url: "https://github.com/bhuvan-somisetty/lyvern" },
+    ],
   },
   {
     name: "AI Trip Optimizer",
@@ -264,7 +278,7 @@ const Work = () => {
             <div className="work-box" key={index}>
               <div className="work-info">
                 <div className="work-title">
-                  <h3>0{index + 1}</h3>
+                  <h3>{String(index + 1).padStart(2, "0")}</h3>
                   <div>
                     <h4>{proj.name}</h4>
                     <p>{proj.category}</p>
@@ -273,6 +287,7 @@ const Work = () => {
                 <h4>About Project</h4>
                 <p>{proj.about}</p>
 
+                <div className="work-btns">
                 {proj.link && proj.buttonLabel && (
                   <a
                     href={proj.link}
@@ -289,6 +304,20 @@ const Work = () => {
                     {proj.buttonLabel}
                   </a>
                 )}
+                {proj.extraLinks?.map((l) => (
+                  <a
+                    key={l.url}
+                    href={l.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="live-demo-btn"
+                    aria-label={`${l.label} — ${proj.name}`}
+                  >
+                    <ExternalLinkIcon />
+                    {l.label}
+                  </a>
+                ))}
+                </div>
               </div>
               <WorkImage image={proj.image ?? "/images/placeholder.webp"} alt={proj.name} link={proj.link} />
             </div>

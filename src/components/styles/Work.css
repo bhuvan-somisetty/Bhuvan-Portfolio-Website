@@ -277,11 +277,25 @@
   transform: translate(1px, -1px);
 }
 
+/* Row of project buttons (Live Demo plus optional extra links) */
+.work-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.work-btns .live-demo-btn {
+  margin-top: 0;
+}
+
 /* ─── Responsive adjustments for button ─────────────────────────── */
 @media only screen and (max-width: 1400px) {
   .live-demo-btn {
     font-size: 11px;
     padding: 8px 14px;
+    margin-top: 14px;
+  }
+  .work-btns {
     margin-top: 14px;
   }
   .work-heading-note {
