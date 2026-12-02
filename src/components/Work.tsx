@@ -40,6 +40,15 @@ const projects: Project[] = [
     ],
   },
   {
+    name: "Crucible - AI Agent Evaluation Harness",
+    category: "Evaluation Harness for LLM Agents",
+    about:
+      "Tests tool-using LLM agents on 27 multi-step and safety tasks in a sandboxed company and grades what they actually changed. First result: the higher-scoring of two models broke refund policy twice.",
+    image: "/images/14_crucible_card.jpg",
+    link: "https://github.com/bhuvan-somisetty/crucible",
+    buttonLabel: "GitHub",
+  },
+  {
     name: "AI Trip Optimizer",
     category: "Explainable AI for Business Travel",
     about:
